@@ -1,3 +1,3 @@
 # Demo 2
 
-Some text
+Repositório de teste — usado para praticar git push e configuração de branch
